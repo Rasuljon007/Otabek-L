@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 1210px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+header{
+  background-image:  url('./imges/Rectangle\ 2\ \(1\).png');
+  background-position: center;
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 80vh;
+  padding: 0 50px;
+}
+
+.brands{
+  background-color: #0d0d0d;
+  padding: 30px 0;
+}
+.brands-wrapper{
+  display: flex;
+  justify-content: space-between;
+}
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  list-style-type: none;
+ gap: 35px;
+  color: #736767;
+  font-size: 15px;
+}
+
+.image-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  position: relative;
+}
+
+.text-overlay {
+ 
+  color: black;
+  font-weight: bold;
+  text-align: left;
+}
+
+.btn {
+  background-color: #0d0d0d;
+  color: #fff;
+
+  padding: 15px 50px;
+  border: none;
+  border-radius: 5px;
+  transition: all 0.2s linear;
+
+border-radius: 62px;
+padding-top: 16px;
+padding-right: 54px;
+padding-bottom: 16px;
+padding-left: 54px;
+
+}
+
+.btn:hover {
+  background-color: #0d0d0d;
+}
+.special-wrapper{
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+.special-card-wrap{
+  display: flex;
+}
+
+.gucci{
+  display: flex;
+}
+
+
+
